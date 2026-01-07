@@ -75,7 +75,7 @@ from rooms
 where price_per_day > 1000000;
 
 -- Liệt kê các lần đặt phòng diễn ra trong năm 2024 
-select *
+select guest_id, room_id, check_in, check_out
 from bookings
 where year(check_in) = 2024;
 
